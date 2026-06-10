@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "Ecom-App",
+    "scheme": "your-app-scheme",
     "slug": "Ecom-App",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,6 +21,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "plugins": ["expo-router", "expo-status-bar"]
   }
 }
